@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useEffect, useState, useRef } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { cn } from "@/lib/utils"
 // We'll simplisticly list a few major timezones for the dropdown
@@ -17,10 +17,16 @@ export function LocalTime() {
     const [activeZone, setActiveZone] = useState(timeZones[0])
     const [isOpen, setIsOpen] = useState(false)
 
+    const initialized = useRef(false)
+
     // Auto-detect user timezone
     useEffect(() => {
+        if (initialized.current) return
+        initialized.current = true
+
         const userZone = Intl.DateTimeFormat().resolvedOptions().timeZone
         const startZone = timeZones.find(tz => tz.zone === userZone) || timeZones[0]
+
         setActiveZone(startZone)
     }, [])
 

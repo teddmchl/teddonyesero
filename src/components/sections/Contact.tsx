@@ -26,9 +26,9 @@ export function Contact() {
                     transition={{ duration: 0.5, delay: 0.1 }}
                 >
                     <MagneticButton strength={0.3}>
-                        <a href="mailto:tedd@example.com" className="block">
+                        <a href="mailto:teddonyesero7@gmail.com" className="block">
                             <h3 className="text-4xl md:text-6xl font-bold tracking-tighter hover:text-accent transition-colors">
-                                tedd@example.com
+                                teddonyesero7@gmail.com
                             </h3>
                         </a>
                     </MagneticButton>

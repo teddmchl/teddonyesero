@@ -1,9 +1,8 @@
 "use client"
 
 import { motion, useSpring, useTransform, useMotionValue, useScroll } from "framer-motion"
-import { useState, useRef, useEffect } from "react"
+import { useState, useEffect } from "react"
 import { cn } from "@/lib/utils"
-// import Image from "next/image" // Assuming we had a real image, but we'll use a placeholder div
 
 export function IdentityTag() {
     const [isFlipped, setIsFlipped] = useState(false)
@@ -107,7 +106,7 @@ export function IdentityTag() {
                             <div className="w-8 h-8 bg-text-primary/80" style={{ maskImage: 'url("data:image/svg+xml,...")' }} /> {/* Simulated QR */}
                             <div className="grid grid-cols-4 gap-0.5 p-1 w-full h-full">
                                 {Array.from({ length: 16 }).map((_, i) => (
-                                    <div key={i} className={cn("bg-text-primary", Math.random() > 0.5 ? "opacity-100" : "opacity-20")} />
+                                    <div key={i} className={cn("bg-text-primary", (i % 3 === 0 || i % 5 === 0) ? "opacity-100" : "opacity-20")} />
                                 ))}
                             </div>
                         </div>

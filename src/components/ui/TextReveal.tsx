@@ -1,6 +1,6 @@
 "use client"
 
-import { motion, useInView, MotionProps } from "framer-motion"
+import { motion, useInView } from "framer-motion"
 import { useRef } from "react"
 import { cn } from "@/lib/utils"
 

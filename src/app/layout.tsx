@@ -3,7 +3,6 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { Navbar } from "@/components/layout/Navbar";
-import { GridOverlay } from "@/components/ui/GridOverlay"; // Keeping as fallback or overlay
 import { AsciiBackground } from "@/components/ui/AsciiBackground";
 import { IdentityTag } from "@/components/ui/IdentityTag";
 import { CommandMenu } from "@/components/ui/CommandMenu";
@@ -37,7 +36,6 @@ export default function RootLayout({
         >
           <SmoothScroll />
           <AsciiBackground />
-          <GridOverlay />
           <IdentityTag />
           <Navbar />
           <CommandMenu />
