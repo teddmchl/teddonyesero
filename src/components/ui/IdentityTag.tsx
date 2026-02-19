@@ -66,9 +66,14 @@ export function IdentityTag() {
                     <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-transparent skew-x-12 group-hover:animate-shine pointer-events-none" />
 
                     <div className="p-5 flex gap-4 items-center h-full">
-                        {/* Backgroundless Photo Placeholder */}
-                        <div className="w-24 h-24 rounded-full bg-gradient-to-br from-accent/20 to-accent/5 flex items-center justify-center border border-accent/20 shadow-inner">
-                            <span className="text-xs text-accent">PHOTO</span>
+                        {/* Photo */}
+                        <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-accent/30 shadow-inner bg-black/20">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
+                                src="/me.png"
+                                alt="ID Photo"
+                                className="w-full h-full object-cover opacity-90 mix-blend-luminosity hover:mix-blend-normal transition-all"
+                            />
                         </div>
 
                         <div className="space-y-1">

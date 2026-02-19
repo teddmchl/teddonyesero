@@ -64,9 +64,14 @@ export function Hero() {
                     <div className="absolute inset-0 bg-gradient-to-tr from-accent/20 to-transparent rounded-2xl" />
                     <div className="w-full h-full bg-card-bg rounded-2xl overflow-hidden backdrop-blur-sm border border-border-color shadow-2xl relative">
                         <div className="absolute inset-0 bg-grid-black/[0.02] dark:bg-grid-white/[0.02]" />
-                        {/* Placeholder for portrait */}
-                        <div className="w-full h-full flex items-center justify-center text-text-secondary/30 font-medium">
-                            <span className="sr-only">Portrait</span>
+                        <div className="relative w-full h-full group">
+                            <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 mix-blend-overlay z-10" />
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
+                                src="/me.png"
+                                alt="Tedd Onyesero"
+                                className="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-700"
+                            />
                         </div>
                     </div>
                 </motion.div>
